@@ -1,4 +1,4 @@
-																										#!/bin/bash
+#!/bin/bash																										#!/bin/bash
 
    CYAN="\e[36m"
    HIJAU="\e[32m"
